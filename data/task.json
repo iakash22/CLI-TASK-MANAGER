@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "title": "Learn Go",
+    "done": true
+  },
+  {
+    "id": 2,
+    "title": "How much easier",
+    "done": false
+  },
+  {
+    "id": 3,
+    "title": "Test Tasks",
+    "done": false
+  },
+  {
+    "id": 4,
+    "title": "Test 2 Tasks",
+    "done": false
+  }
+]
